@@ -66,7 +66,7 @@ Or copy `SKILL.md` into your agent's skills folder.
 
 ## Paid edition
 
-The paid **Document Extraction Verifier** by the same creator, WinSoftLabs ([Agensi listing](https://www.agensi.io/skills/pdf-extraction-accuracy-checker-data-verifier)), adds the
+The paid **Document Extraction Verifier** by the same creator, WinSoftLabs ([Agensi listing](https://www.agensi.io/skills/pdf-to-csv-accuracy-check-find-every-wrong-cell)), adds the
 one-command CLI: CSV, JSON array and JSONL input, row matching by key or index, Markdown
 and JSON reports, corrected CSV export, an accuracy threshold for CI gates, and a test
 suite. Zero runtime dependencies, no API keys. Available on Agensi from the same creator.
